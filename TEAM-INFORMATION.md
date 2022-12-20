@@ -1,0 +1,9 @@
+# TEAM INFORMATION:
+## TEAM NO.10
+
+|SI.NO| NAME| ROLL.NO| USN|
+|------|--------------------|----------|------------|
+|1|ANANYA HAMPIMATH|1766|01fe22bei047|
+|2|MEDINI |17|01fe22bee
+|3|MANJUNATH DARIYAGOL|1749|01fe22bei045|
+|4|UJWAL RACHOTI|1743|01fe22bec255|
