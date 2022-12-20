@@ -4,6 +4,6 @@
 |SI.NO| NAME| ROLL.NO| USN|
 |------|--------------------|----------|------------|
 |1|ANANYA HAMPIMATH|1766|01fe22bei047|
-|2|MEDINI |17|01fe22bee
+|2|MEDINI MARKANDE |1756|01fe22bee078|
 |3|MANJUNATH DARIYAGOL|1749|01fe22bei045|
 |4|UJWAL RACHOTI|1743|01fe22bec255|
