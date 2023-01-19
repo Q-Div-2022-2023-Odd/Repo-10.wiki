@@ -9,6 +9,12 @@
 
 
 #Bottle Handling unit
+## Circuit diagram
+
+![Screenshot (5)](https://user-images.githubusercontent.com/119678908/213527613-e1c64e71-3dfd-43a1-bc4d-960b84a5cbf0.png)
+##Flow chart
+
+
 ## Bill of materials
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
@@ -146,10 +152,6 @@ Sl.no. | Name of the material | Quantity | Material with which part is madeof | 
 
 </body>
 </html>
-## Circuit diagram
-
-![Screenshot (5)](https://user-images.githubusercontent.com/119678908/213527613-e1c64e71-3dfd-43a1-bc4d-960b84a5cbf0.png)
-##Flow chart
 
 
 
