@@ -96,11 +96,9 @@ td
 
 <body link="#0563C1" vlink="#954F72">
 
-# INDICATOR:
-![WhatsApp Image 2023-01-20 at 13 29 22](https://user-images.githubusercontent.com/119642842/213648490-fa7ee641-9c18-46f8-b8b0-6416933b4a08.jpg)
-
-
 # FILLING ASSEMBLY
+
+![SCREENSHOT 4](https://user-images.githubusercontent.com/120722983/213648652-3cdb8333-3db1-4e2a-a6e0-f3da5088661c.png)
 
 
 ![Screenshot (2)](https://user-images.githubusercontent.com/120722983/213647786-780f60d9-87e1-4923-8eae-4355ea1496cd.png)
