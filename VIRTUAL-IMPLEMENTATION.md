@@ -18,6 +18,9 @@
 ![Screenshot (6)](https://user-images.githubusercontent.com/119678908/213535231-1dab867d-ef46-4c13-aec2-f0250701f90e.png)
 
 ## 3D Modelling
+![Screenshot (7)](https://user-images.githubusercontent.com/119678908/213649017-b066067a-564b-44bc-aa06-a6049d04380e.png)
+![Screenshot (8)](https://user-images.githubusercontent.com/119678908/213649084-6d3a0f18-dd53-4d87-a05d-ba29e471aa23.png)
+
 
 ## Bill of materials
 
