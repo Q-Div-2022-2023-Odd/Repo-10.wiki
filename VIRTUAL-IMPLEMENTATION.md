@@ -18,6 +18,10 @@
 ![Screenshot (6)](https://user-images.githubusercontent.com/119678908/213535231-1dab867d-ef46-4c13-aec2-f0250701f90e.png)
 
 ## 3D Modelling
+ # Bottle holder![Screenshot (7)](https://user-images.githubusercontent.com/119678908/213643027-797522c3-28bb-4c9f-bb55-dab874fc154f.png)
+# Bearing and holding assembly
+![Screenshot (8)](https://user-images.githubusercontent.com/119678908/213643423-0e5758a0-38f4-4298-a4d7-81e07f616269.png)
+
 
 ## Bill of materials
 
