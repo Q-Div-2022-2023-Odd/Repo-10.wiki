@@ -107,6 +107,9 @@ td
 ![Screenshot (2)](https://user-images.githubusercontent.com/120722983/213647786-780f60d9-87e1-4923-8eae-4355ea1496cd.png)
 
 
+# INDICATOR:
+![WhatsApp Image 2023-01-20 at 13 29 22](https://user-images.githubusercontent.com/119642842/213651507-562cb406-77f4-4ffb-a5c1-3bbe9b83644f.jpg)
+
 
   | Bill of materials |   |   |   |  
 -- | -- | -- | -- | -- | --
