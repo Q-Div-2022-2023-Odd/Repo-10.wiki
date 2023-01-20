@@ -96,6 +96,17 @@ td
 
 <body link="#0563C1" vlink="#954F72">
 
+## Indication
+# Circuit diagram
+![WhatsApp Image 2023-01-20 at 12 14 59](https://user-images.githubusercontent.com/119914528/213634378-57d0d29d-38cf-44e8-8a32-e56be0100f89.jpg)
+
+# 3D Modelling
+
+![cap despenser](https://user-images.githubusercontent.com/119914528/213635420-4c3ed8f8-f6e5-4573-995e-12af8ffe83f1.png)
+![image](https://user-images.githubusercontent.com/119914528/213635761-9f73c3b5-a612-4116-9015-1ed78b6fe601.png)
+![nuts](https://user-images.githubusercontent.com/119914528/213636069-2ef1ccc7-dd6b-412b-b216-7e7767d8a7df.png)
+
+
 
 
   | Bill of materials |   |   |   |  
