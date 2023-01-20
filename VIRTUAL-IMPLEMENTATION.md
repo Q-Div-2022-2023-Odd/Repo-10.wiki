@@ -18,10 +18,6 @@
 ![Screenshot (6)](https://user-images.githubusercontent.com/119678908/213535231-1dab867d-ef46-4c13-aec2-f0250701f90e.png)
 
 ## 3D Modelling
- # Bottle holder![Screenshot (7)](https://user-images.githubusercontent.com/119678908/213643027-797522c3-28bb-4c9f-bb55-dab874fc154f.png)
-# Bearing and holding assembly
-![Screenshot (8)](https://user-images.githubusercontent.com/119678908/213643423-0e5758a0-38f4-4298-a4d7-81e07f616269.png)
-
 
 ## Bill of materials
 
@@ -100,17 +96,6 @@ td
 
 <body link="#0563C1" vlink="#954F72">
 
-## Indication
-# Circuit diagram
-![WhatsApp Image 2023-01-20 at 12 14 59](https://user-images.githubusercontent.com/119914528/213634378-57d0d29d-38cf-44e8-8a32-e56be0100f89.jpg)
-
-# 3D Modelling
-
-![cap despenser](https://user-images.githubusercontent.com/119914528/213635420-4c3ed8f8-f6e5-4573-995e-12af8ffe83f1.png)
-![image](https://user-images.githubusercontent.com/119914528/213635761-9f73c3b5-a612-4116-9015-1ed78b6fe601.png)
-![nuts](https://user-images.githubusercontent.com/119914528/213636069-2ef1ccc7-dd6b-412b-b216-7e7767d8a7df.png)
-
-
 
 
   | Bill of materials |   |   |   |  
@@ -169,8 +154,23 @@ Sl.no. | Name of the material | Quantity | Material with which part is madeof | 
 
 
 
+
 </body>
 </html>
+
+
+
+## Filling assembly
+
+
+# Circuit diagram
+![Screenshot (2)](https://user-images.githubusercontent.com/120722983/213629980-6037b816-58f1-442a-a960-80984cff3cc1.png)
+
+#Flow chart
+
+![Screenshot (3)](https://user-images.githubusercontent.com/120722983/213630785-73a56586-a7dc-48e8-8097-ef13b4e1e7f4.png)
+
+
 
 
 
