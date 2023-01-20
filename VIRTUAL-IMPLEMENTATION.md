@@ -109,6 +109,8 @@ td
 
 
 # INDICATOR:
+![WhatsApp Image 2023-01-20 at 14 32 37](https://user-images.githubusercontent.com/119642842/213657085-9a681163-1b33-4567-a9d7-9dbc06a7f9d2.jpg)
+
 ![WhatsApp Image 2023-01-20 at 13 46 25](https://user-images.githubusercontent.com/119642842/213652060-2a3cc41f-1e59-4f6a-af29-511d595398d7.jpg)
 
 ![WhatsApp Image 2023-01-20 at 13 29 22](https://user-images.githubusercontent.com/119642842/213651507-562cb406-77f4-4ffb-a5c1-3bbe9b83644f.jpg)
