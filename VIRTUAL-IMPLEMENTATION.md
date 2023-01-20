@@ -158,6 +158,11 @@ Sl.no. | Name of the material | Quantity | Material with which part is madeof | 
 </html>
 
 
+## Indication
+# Circuit diagram
+![WhatsApp Image 2023-01-20 at 12 14 59](https://user-images.githubusercontent.com/119914528/213634378-57d0d29d-38cf-44e8-8a32-e56be0100f89.jpg)
+
+
 
 
 
