@@ -18,11 +18,6 @@
 ![Screenshot (6)](https://user-images.githubusercontent.com/119678908/213535231-1dab867d-ef46-4c13-aec2-f0250701f90e.png)
 
 ## 3D Modelling
-# Bottle holder
-![Screenshot (7)](https://user-images.githubusercontent.com/119678908/213647047-9693a2ab-5bab-4055-a00a-fe3b7bdc6233.png)
-# Bearing and holding assembly
-![Screenshot (8)](https://user-images.githubusercontent.com/119678908/213647269-9047d887-f700-4dbf-857c-afbcd83acbdf.png)
-
 
 ## Bill of materials
 
@@ -100,6 +95,11 @@ td
 </head>
 
 <body link="#0563C1" vlink="#954F72">
+
+# FILLING ASSEMBLY
+
+
+![Screenshot (2)](https://user-images.githubusercontent.com/120722983/213647786-780f60d9-87e1-4923-8eae-4355ea1496cd.png)
 
 
 
