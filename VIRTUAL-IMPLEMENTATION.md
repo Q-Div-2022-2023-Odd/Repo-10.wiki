@@ -20,9 +20,10 @@
 ## 3D Modelling
 ![Screenshot (7)](https://user-images.githubusercontent.com/119678908/213649017-b066067a-564b-44bc-aa06-a6049d04380e.png)
 ![Screenshot (8)](https://user-images.githubusercontent.com/119678908/213649084-6d3a0f18-dd53-4d87-a05d-ba29e471aa23.png)
+![WhatsApp Image 2023-01-20 at 14 16 43](https://user-images.githubusercontent.com/119642842/213653759-a3368407-2c71-415e-a245-c390205b7232.jpg)
 
 
-## Bill of materials
+
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -108,6 +109,8 @@ td
 
 
 # INDICATOR:
+![WhatsApp Image 2023-01-20 at 13 46 25](https://user-images.githubusercontent.com/119642842/213652060-2a3cc41f-1e59-4f6a-af29-511d595398d7.jpg)
+
 ![WhatsApp Image 2023-01-20 at 13 29 22](https://user-images.githubusercontent.com/119642842/213651507-562cb406-77f4-4ffb-a5c1-3bbe9b83644f.jpg)
 
 
