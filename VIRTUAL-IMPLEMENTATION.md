@@ -14,7 +14,7 @@
 
 ![Screenshot (5)](https://user-images.githubusercontent.com/119678908/213527613-e1c64e71-3dfd-43a1-bc4d-960b84a5cbf0.png)
 
-![sc](https://user-images.githubusercontent.com/119642842/213965760-ef7d2ed0-647e-4926-8c86-75efc3d5e6cc.png)
+![circuit ss](https://user-images.githubusercontent.com/119642842/213509894-4fc85c0d-b211-4c61-8a1a-be80f14c106d.png)
 
 ![Screenshot (2)](https://user-images.githubusercontent.com/120722983/213647786-780f60d9-87e1-4923-8eae-4355ea1496cd.png)
 
@@ -29,6 +29,9 @@
 ![FLOWCHART](https://user-images.githubusercontent.com/119642842/213509473-9ddc8c4b-3e04-4b3d-b47b-f95b888e1aaa.jpeg)
 
 ![WhatsApp Image 2023-01-20 at 14 32 37](https://user-images.githubusercontent.com/119642842/213657085-9a681163-1b33-4567-a9d7-9dbc06a7f9d2.jpg)
+
+![Screenshot (3)](https://user-images.githubusercontent.com/120722983/213966032-a2b38828-944d-4bda-b2eb-5dced08c37db.png)
+
 
 ## Bill of materials
 <html xmlns:v="urn:schemas-microsoft-com:vml"
