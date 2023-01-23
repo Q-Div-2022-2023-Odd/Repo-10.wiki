@@ -1,33 +1,34 @@
 # VIRTUAL IMPLEMENTATION
 ## 3D modelling
-![FLOWCHART](https://user-images.githubusercontent.com/119642842/213509473-9ddc8c4b-3e04-4b3d-b47b-f95b888e1aaa.jpeg)
-
-![circuit ss](https://user-images.githubusercontent.com/119642842/213509894-4fc85c0d-b211-4c61-8a1a-be80f14c106d.png)
-
 
 ![WhatsApp Image 2023-01-19 at 23 35 18](https://user-images.githubusercontent.com/119642842/213525067-e9dce66f-d958-4826-a528-747eab7b675a.jpg)
-
 ![Screenshot (21)](https://user-images.githubusercontent.com/119678908/213962860-0b41559c-eea7-44e8-8005-9b4ce16ac1c9.png)
-
 ![Screenshot (22)](https://user-images.githubusercontent.com/119678908/213962896-127674cb-4f6f-40a8-bcaf-afde88b69819.png)
-
 ![Screenshot (23)](https://user-images.githubusercontent.com/119678908/213962915-c8dac677-ad8d-4dbb-b664-d78c6637947d.png)
+![WhatsApp Image 2023-01-20 at 13 29 22](https://user-images.githubusercontent.com/119642842/213651507-562cb406-77f4-4ffb-a5c1-3bbe9b83644f.jpg)
+![WhatsApp Image 2023-01-20 at 11 16 02 PM](https://user-images.githubusercontent.com/119678908/213963368-cba208ff-cf99-4166-b83b-8cd86505f208.jpeg)
+![WhatsApp Image 2023-01-20 at 11 22 54 PM](https://user-images.githubusercontent.com/119678908/213963378-11f7b321-8e7c-4633-b75e-05634b7e367b.jpeg)
+![WhatsApp Image 2023-01-22 at 10 56 54 PM](https://user-images.githubusercontent.com/119678908/213963394-ffafd425-1bd9-44f8-90a8-6a4f1432811f.jpeg)
 
-
-
-## Bottle Handling unit
 ## Circuit diagram
 
 ![Screenshot (5)](https://user-images.githubusercontent.com/119678908/213527613-e1c64e71-3dfd-43a1-bc4d-960b84a5cbf0.png)
+
+![circuit ss](https://user-images.githubusercontent.com/119642842/213509894-4fc85c0d-b211-4c61-8a1a-be80f14c106d.png)
+
+![Screenshot (2)](https://user-images.githubusercontent.com/120722983/213647786-780f60d9-87e1-4923-8eae-4355ea1496cd.png)
+
+![WhatsApp Image 2023-01-20 at 13 46 25](https://user-images.githubusercontent.com/119642842/213652060-2a3cc41f-1e59-4f6a-af29-511d595398d7.jpg)
+# integrated circuit diagram
+![Screenshot (12)](https://user-images.githubusercontent.com/119678908/213965069-3a545990-f62d-422e-82ae-0a5499596124.png)
 
 ## Flow chart
 
 ![Screenshot (6)](https://user-images.githubusercontent.com/119678908/213535231-1dab867d-ef46-4c13-aec2-f0250701f90e.png)
 
+![FLOWCHART](https://user-images.githubusercontent.com/119642842/213509473-9ddc8c4b-3e04-4b3d-b47b-f95b888e1aaa.jpeg)
 
-
-
-
+![WhatsApp Image 2023-01-20 at 14 32 37](https://user-images.githubusercontent.com/119642842/213657085-9a681163-1b33-4567-a9d7-9dbc06a7f9d2.jpg)
 
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
@@ -105,81 +106,68 @@ td
 
 <body link="#0563C1" vlink="#954F72">
 
-# FILLING ASSEMBLY
-
-![SCREENSHOT 4](https://user-images.githubusercontent.com/120722983/213648652-3cdb8333-3db1-4e2a-a6e0-f3da5088661c.png)
 
 
-![Screenshot (2)](https://user-images.githubusercontent.com/120722983/213647786-780f60d9-87e1-4923-8eae-4355ea1496cd.png)
-
-
-# INDICATOR:
-![WhatsApp Image 2023-01-20 at 14 32 37](https://user-images.githubusercontent.com/119642842/213657085-9a681163-1b33-4567-a9d7-9dbc06a7f9d2.jpg)
-
-![WhatsApp Image 2023-01-20 at 13 46 25](https://user-images.githubusercontent.com/119642842/213652060-2a3cc41f-1e59-4f6a-af29-511d595398d7.jpg)
-
-![WhatsApp Image 2023-01-20 at 13 29 22](https://user-images.githubusercontent.com/119642842/213651507-562cb406-77f4-4ffb-a5c1-3bbe9b83644f.jpg)
-
-
-  | Bill of materials |   |   |   |  
--- | -- | -- | -- | -- | --
-Sl.no. | Name of the material | Quantity | Material with which part is madeof | Description about part | Fabrication process if needed
-1 | 3D printed Plates | 3 | plastic | 20cm diameter and 1cm thick | 3D printing
-2 | 12V DC gear motor | 2 |   | 12 V 300mA |  
-3 | 5V voltage regulator | 1 |   | 5V |  
-4 | Spacers | 4 | plastic | 8mm diameter and 5cm long |  
-5 | IR Sensors | 3 |   |   |  
-6 | DC Power jack | 1 |   |   |  
-7 | small wood  screws | 10 |   |   |  
-8 | 2.5 inch long screws | 5 |   | 2.5 inch long |  
-9 | 2 inch long screws | 10 |   | 2 inch long |  
-10 | 1.5 inch long screws | 10 |   | 1 inch long |  
-11 | nuts and bolts | 20 |   |   |  
-12 | Bearing and holding assembly | 1 | plastic |   |  
-13 | Bottle guide | 1 | rubber |   |  
-14 | Stepper motor holding    assembly | 1 |   |   |  
-15 | Linear sliding bearing for 8mm shaft | 2 |   |   |  
-16 | NEMA 17 stepper motor | 1 |   |   |  
-17 | 20 teeth pulley | 1 |   | 20 teeths |  
-18 | Spring | 1 |   |   |  
-19 | 280mm timing belt | 1 |   | 280mm |  
-20 | 6 inches shaft | 2 | rubber | 6 inch |  
-21 | 12 inches long shaft | 2 | steel | 12inch |  
-22 | 60 teeth pulley | 1 |   | 60 teeths |  
-23 | mounting brackets | 5 |   |   |  
-24 | Air pump | 1 |   |   |  
-25 | Air solenoid valve | 1 |   |   |  
-26 | 12 V Waterpump | 1 |   | 12V |  
-27 | Conveyor belt 50 cm | 1 | rubber sheet | 50cm | stitching
-28 | conveyor side walls | 2 | acrylic sheet | 55cm *10cm*1cm | cutting and sanding
-29 | pcb | 1 |   |   |  
-30 | Arduino Mega 2560 | 1 |   |   |  
-31 | Stepper motor drive | 1 |   |   |  
-32 | Male and female pins | 20 |   |   |  
-33 | 1k ohm resistors | 6 |   |   |  
-34 | 10k ohm resistors | 1 |   |   |  
-35 | 220 ohm resistors | 1 |   |   |  
-36 | 12V DC relay | 3 |   | 12V |  
-37 | led | 2 |   | 5mm |  
-38 | transistors | 5 |   |   |  
-39 | tactile switch | 1 |   | 12mm |  
-40 | 12V buzzer | 1 |   | 12V |  
-41 | 220 microfarad capacitor | 2 |   | 220µF |  
-42 | diodes | 5 |   |   |  
-43 | voltage stepdown convertor | 1 |   |   |  
-44 | nob | 1 |   |   |  
-45 | siringe 20ml | 2 | plastic | 20 ml |  
-46 | pipe | 2 | rubber | 10mm diameter and 50cm long |  
-47 | Container | 2 | acrylic sheet |   | cutting and bending
-48 | cap despensor | 1 | plastic |   | 3D printing
-49 | foundation |   | acrylic or foam sheet |   | cutting and bending
-  |   |   |   |   |  
-
+  | Bill of materials |   |   |   |   |  
+-- | -- | -- | -- | -- | -- | --
+Sl.no. | Name of the material | Quantity | Material with which part is madeof | Description about part | Fabrication process if needed |  
+1 | 3D printed Plates | 3 | plastic | 20cm diameter and 1cm thick | 3D printing |  
+2 | 12V DC gear motor | 2 |   | 12 V 300mA |   |  
+3 | 5V voltage regulator | 1 |   | 5V |   |  
+4 | Spacers | 4 | plastic | 8mm diameter and 5cm long |   |  
+5 | IR Sensors | 3 |   |   |   |  
+6 | DC Power jack | 1 |   |   |   |  
+7 | small wood  screws | 10 |   |   |   |  
+8 | 2.5 inch long screws | 5 |   | 2.5 inch long |   |  
+9 | 2 inch long screws | 10 |   | 2 inch long |   |  
+10 | 1.5 inch long screws | 10 |   | 1 inch long |   |  
+11 | nuts and bolts | 20 |   |   |   |  
+12 | Bearing and holding assembly | 1 | plastic |   |   |  
+13 | Bottle guide | 1 | rubber |   |   |  
+14 | Stepper motor holding    assembly | 1 |   |   |   |  
+15 | Linear sliding bearing for 8mm shaft | 2 |   |   |   |  
+16 | NEMA 17 stepper motor | 1 |   |   |   |  
+17 | 20 teeth pulley | 1 |   | 20 teeths |   |  
+18 | Spring | 1 |   |   |   |  
+19 | 280mm timing belt | 1 |   | 280mm |   |  
+20 | 6 inches shaft | 2 | rubber | 6 inch |   |  
+21 | 12 inches long shaft | 2 | steel | 12inch |   |  
+22 | 60 teeth pulley | 1 |   | 60 teeths |   |  
+23 | mounting brackets | 5 |   |   |   |  
+24 | Air pump | 1 |   |   |   |  
+25 | Air solenoid valve | 1 |   |   |   |  
+26 | 12 V Waterpump | 1 |   | 12V |   |  
+27 | Conveyor belt 50 cm | 1 | rubber sheet | 50cm | stitching |  
+28 | conveyor side walls | 2 | acrylic sheet | 55cm *10cm*1cm | cutting and sanding |  
+  |   |   |   |   |   |  
+29 | Arduino Mega 2560 | 1 |   |   |   |  
+30 | Stepper motor drive | 1 |   |   |   |  
+31 | Male and female pins | 20 |   |   |   |  
+32 | 1k ohm resistors | 6 |   |   |   |  
+33 | 10k ohm resistors | 1 |   |   |   |  
+34 | 220 ohm resistors | 1 |   |   |   |  
+35 | 12V DC relay | 3 |   | 12V |   |  
+36 | led | 2 |   | 5mm |   |  
+37 | transistors | 5 |   |   |   |  
+38 | tactile switch | 1 |   | 12mm |   |  
+39 | 12V buzzer | 1 |   | 12V |   |  
+40 | 220 microfarad capacitor | 2 |   | 220µF |   |  
+41 | diodes | 5 |   |   |   |  
+42 | voltage stepdown convertor | 1 |   |   |   |  
+43 | nob | 1 |   |   |   |  
+44 | siringe 20ml | 2 | plastic | 20 ml |   |  
+45 | pipe | 2 | rubber | 10mm diameter and 50cm long |   |  
+46 | Container | 2 | acrylic sheet |   | cutting and bending |  
+47 | cap despensor | 1 | plastic |   | 3D printing |  
+48 | foundation |   | acrylic or foam sheet |   | cutting and bending |  
+  |   |   |   |   |   |  
 
 
 
 </body>
+
 </html>
+
 
 
 
