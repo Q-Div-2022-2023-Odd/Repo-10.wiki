@@ -26,7 +26,8 @@
 
 ![Screenshot (6)](https://user-images.githubusercontent.com/119678908/213535231-1dab867d-ef46-4c13-aec2-f0250701f90e.png)
 
-![FLOWCHART](https://user-images.githubusercontent.com/119642842/213509473-9ddc8c4b-3e04-4b3d-b47b-f95b888e1aaa.jpeg)
+<img width="243" alt="FLO" src="https://user-images.githubusercontent.com/119642842/213988494-a3bc648d-049e-4a4e-87a6-a6e436ef7a80.png">
+
 
 ![WhatsApp Image 2023-01-20 at 14 32 37](https://user-images.githubusercontent.com/119642842/213657085-9a681163-1b33-4567-a9d7-9dbc06a7f9d2.jpg)
 
