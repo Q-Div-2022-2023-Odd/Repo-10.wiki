@@ -14,7 +14,7 @@
 
 ![Screenshot (5)](https://user-images.githubusercontent.com/119678908/213527613-e1c64e71-3dfd-43a1-bc4d-960b84a5cbf0.png)
 
-![circuit ss](https://user-images.githubusercontent.com/119642842/213509894-4fc85c0d-b211-4c61-8a1a-be80f14c106d.png)
+![sc](https://user-images.githubusercontent.com/119642842/213965760-ef7d2ed0-647e-4926-8c86-75efc3d5e6cc.png)
 
 ![Screenshot (2)](https://user-images.githubusercontent.com/120722983/213647786-780f60d9-87e1-4923-8eae-4355ea1496cd.png)
 
