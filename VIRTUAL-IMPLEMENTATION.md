@@ -2,6 +2,8 @@
 ## 3D modelling
 
 ![WhatsApp Image 2023-01-19 at 23 35 18](https://user-images.githubusercontent.com/119642842/213525067-e9dce66f-d958-4826-a528-747eab7b675a.jpg)
+![assembly](https://user-images.githubusercontent.com/119642842/214210136-2d080cb1-1909-49e3-bc9c-f37798825fef.png)
+
 ![Screenshot (21)](https://user-images.githubusercontent.com/119678908/213962860-0b41559c-eea7-44e8-8005-9b4ce16ac1c9.png)
 ![Screenshot (22)](https://user-images.githubusercontent.com/119678908/213962896-127674cb-4f6f-40a8-bcaf-afde88b69819.png)
 ![Screenshot (23)](https://user-images.githubusercontent.com/119678908/213962915-c8dac677-ad8d-4dbb-b664-d78c6637947d.png)
