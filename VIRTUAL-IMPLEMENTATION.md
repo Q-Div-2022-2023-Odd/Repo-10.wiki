@@ -12,6 +12,9 @@
 ![WhatsApp Image 2023-01-20 at 11 22 54 PM](https://user-images.githubusercontent.com/119678908/213963378-11f7b321-8e7c-4633-b75e-05634b7e367b.jpeg)
 ![WhatsApp Image 2023-01-22 at 10 56 54 PM](https://user-images.githubusercontent.com/119678908/213963394-ffafd425-1bd9-44f8-90a8-6a4f1432811f.jpeg)
 
+<img width="240" alt="sa" src="https://user-images.githubusercontent.com/119642842/214614381-d62c377f-71ee-45e9-a613-6a3e29ded819.png">
+
+
 ## Circuit diagram
 
 ![Screenshot (5)](https://user-images.githubusercontent.com/119678908/213527613-e1c64e71-3dfd-43a1-bc4d-960b84a5cbf0.png)
